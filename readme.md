@@ -168,6 +168,6 @@ This project is open source and available under the [MIT License](https://www.go
 
 ## Author
 
-**Osama Hamed**
+**Osama mohamed**
 
 * GitHub: [@osamhmd](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fosamhmd)
